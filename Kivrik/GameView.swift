@@ -569,7 +569,7 @@ final class GameView: UIView, GameHost {
             menuLabels.removeAll()
             let mw = min(W - 32, 380)
             let ml = (W - mw) / 2
-            let mh: CGFloat = 24 + 34 + 8 + 2 * 52 + 2 * (22 + 40 + 12) + 46 + 10 + 48 + 24
+            let mh: CGFloat = 24 + 34 + 8 + 104 + 148 + 46 + 10 + 48 + 24
             let mt = max(10, (H - mh) / 2)
             menuRect.set(ml, mt, ml + mw, mt + mh)
             var y = mt + 24 + 34 + 8

@@ -75,54 +75,150 @@ let allSkills: [Skill] = [
 ]
 
 let glyphRaw: [String: String] = [
-    "arrow": #"""<path d="M4 12h13V5l11 11-11 11v-7H4z"/>"""#,
-    "shield": #"""<path d="M16 3l11 4v8c0 7-5 11-11 14C10 26 5 22 5 15V7z"/>"""#,
-    "portal": #"""<circle cx="16" cy="16" r="12"/><path fill="none" d="M16 9a7 7 0 11-7 7M16 14a2 2 0 11-2 2"/>"""#,
-    "ghost": #"""<path d="M6 29V15a10 10 0 0120 0v14l-3.5-3-3 3-3.5-3-3.5 3-3-3z"/><circle cx="12" cy="15" r="2" fill="#231f20"/><circle cx="20" cy="15" r="2" fill="#231f20"/>"""#,
-    "flame": #"""<path d="M16 3c1 6 9 9 9 18a9 9 0 01-18 0c0-4 2-6 4-8 0 3 2 4 3 4-1-5 0-10 2-14z"/>"""#,
-    "tooth": #"""<path d="M7 5h18c1 8-1 12-3 22-2 0-3-6-6-6s-4 6-6 6C8 17 6 13 7 5z"/>"""#,
-    "burst": #"""<path d="M16 2l3.5 9 9.5-3.5L24 16l7 6-9.5-.5L20 31l-4-8-4 8-2.5-9.5L1 22l7-6-5-8.5L12.5 11z"/>"""#,
-    "axe": #"""<path d="M7 28L21 11" fill="none" stroke-width="4"/><path d="M17 4l11 9-7 3-6-6z"/>"""#,
-    "skull": #"""<path d="M16 4C9 4 5 9 5 15c0 4 2 6 4 7v5h14v-5c2-1 4-3 4-7 0-6-4-11-11-11z"/><circle cx="12" cy="15" r="3" fill="#231f20"/><circle cx="20" cy="15" r="3" fill="#231f20"/><path fill="none" d="M13 27v-4M19 27v-4"/>"""#,
-    "bomb": #"""<circle cx="14" cy="19" r="10"/><path fill="none" d="M21 11l4-4"/><path fill="#facc15" d="M26 2l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/>"""#,
-    "worm": #"""<circle cx="8" cy="22" r="5"/><circle cx="16" cy="16" r="5.5"/><circle cx="24" cy="9" r="6"/><circle cx="25.5" cy="8" r="1.4" fill="#231f20"/>"""#,
-    "apple": #"""<path d="M16 10C12 6 5 8 5 17c0 7 5 12 8 11 2-1 4-1 6 0 3 1 8-4 8-11 0-9-7-11-11-7z"/><path fill="none" d="M16 10c0-3 1-5 3-7"/><path fill="#4ade80" d="M19 5c3-3 7-2 8 0-3 3-6 2-8 0z"/>"""#,
-    "cherry": #"""<circle cx="10" cy="23" r="6"/><circle cx="22" cy="21" r="6"/><path fill="none" d="M10 17c2-7 6-11 12-12M22 15V5"/>"""#,
-    "magnet": #"""<path d="M5 4h8v13a3 3 0 006 0V4h8v13a11 11 0 01-22 0z"/><path fill="#fff" d="M5 4h8v5H5zM19 4h8v5h-8z"/>"""#,
-    "cloud": #"""<path d="M9 20a6 6 0 010-12 8 8 0 0115-1 6 6 0 010 13z"/><path fill="none" d="M10 25v3M16 25v4M22 25v3"/>"""#,
-    "chain": #"""<rect x="2" y="10" width="17" height="12" rx="6"/><rect x="13" y="10" width="17" height="12" rx="6"/>"""#,
-    "clock": #"""<circle cx="16" cy="17" r="12"/><path fill="none" d="M16 10v7l5 3M13 3h6"/>"""#,
-    "crown": #"""<path d="M4 25l2-15 7 7 3-11 3 11 7-7 2 15z"/>"""#,
-    "star": #"""<path d="M16 3l4 9 10 1-7.5 6.5 2.3 9.7L16 24l-8.8 5.2 2.3-9.7L2 13l10-1z"/>"""#,
-    "gift": #"""<rect x="4" y="12" width="24" height="16" rx="2"/><path fill="#ef4444" d="M4 12h24v5H4zM14 12h4v16h-4z"/><path fill="none" d="M16 12c-6-8-11-1-3 0M16 12c6-8 11-1 3 0"/>"""#,
-    "sprout": #"""<path d="M16 29V14" fill="none"/><path d="M16 17C16 9 8 7 4 9c0 8 6 10 12 8z"/><path d="M16 14c0-6 6-9 12-8 0 7-5 9-12 8z"/>"""#,
-    "bolt": #"""<path d="M19 2L6 18h8l-2 12 14-18h-8z"/>"""#,
-    "gear": #"""<path fill="none" stroke-width="5" d="M16 3v4M16 25v4M3 16h4M25 16h4M7 7l3 3M22 22l3 3M25 7l-3 3M10 22l-3 3"/><circle cx="16" cy="16" r="9"/><circle cx="16" cy="16" r="3.5" fill="#fff"/>"""#,
-    "grid": #"""<rect x="3" y="3" width="26" height="26" rx="3"/><path fill="none" d="M11.7 3v26M20.3 3v26M3 11.7h26M3 20.3h26"/>"""#,
-    "scissors": #"""<circle cx="8" cy="24" r="4"/><circle cx="24" cy="24" r="4"/><path fill="none" d="M10 21L26 4M22 21L6 4"/>"""#,
-    "clover": #"""<circle cx="11" cy="11" r="6.5"/><circle cx="21" cy="11" r="6.5"/><circle cx="11" cy="21" r="6.5"/><circle cx="21" cy="21" r="6.5"/><path fill="none" d="M16 16l-2 14"/>"""#,
-    "gem": #"""<path d="M9 5h14l6 8-13 16L3 13z"/><path fill="none" d="M3 13h26M12 13l4 16 4-16M9 5l3 8M23 5l-3 8"/>"""#,
-    "moon": #"""<path d="M22 4a13 13 0 100 24A10 10 0 0122 4z"/>"""#,
-    "bank": #"""<path d="M3 12L16 4l13 8z"/><path fill="none" stroke-width="3" d="M7 15v10M13 15v10M19 15v10M25 15v10M3 28h26"/>"""#,
-    "tag": #"""<path d="M3 16L16 3h12v12L15 28z"/><circle cx="22" cy="10" r="2.5" fill="#fff"/>"""#,
-    "tree": #"""<path d="M14 20h4v9h-4z"/><circle cx="16" cy="12" r="9"/>"""#,
-    "robot": #"""<rect x="5" y="9" width="22" height="16" rx="4"/><circle cx="12" cy="17" r="2.5" fill="#fff"/><circle cx="20" cy="17" r="2.5" fill="#fff"/><path fill="none" d="M16 9V4M12 25v3M20 25v3"/>"""#,
-    "bag": #"""<path d="M8 12a8 8 0 0116 0v16H8z"/><path fill="none" d="M12 21h8"/>"""#,
-    "basket": #"""<path d="M4 13h24l-3 15H7z"/><path fill="none" d="M9 13l5-9M23 13l-5-9M12 19v5M20 19v5"/>"""#,
-    "trophy": #"""<path d="M9 4h14v8a7 7 0 01-14 0z"/><path fill="none" d="M9 7H4c0 6 3 8 6 8M23 7h5c0 6-3 8-6 8M16 19v6M10 28h12"/>"""#,
-    "pause": #"""<rect x="7" y="5" width="6" height="22" rx="2"/><rect x="19" y="5" width="6" height="22" rx="2"/>"""#,
-    "play": #"""<path d="M8 4l20 12L8 28z"/>"""#,
-    "speaker": #"""<path d="M4 12h6l8-7v22l-8-7H4z"/><path fill="none" d="M22 11c3 3 3 7 0 10M25 7c6 5 6 13 0 18"/>"""#,
-    "speakerOff": #"""<path d="M4 12h6l8-7v22l-8-7H4z"/><path fill="none" d="M22 12l7 8M29 12l-7 8"/>"""#,
-    "trash": #"""<path d="M6 9h20l-2 20H8z"/><path fill="none" d="M4 9h24M12 9V4h8v5M13 14v10M19 14v10"/>"""#,
-    "target": #"""<circle cx="16" cy="16" r="12"/><circle cx="16" cy="16" r="7" fill="#fff"/><circle cx="16" cy="16" r="2.5" fill="#ef4444"/>"""#,
-    "move": #"""<path fill="none" d="M16 3v26M3 16h26M16 3l-4 4M16 3l4 4M16 29l-4-4M16 29l4-4M3 16l4-4M3 16l4 4M29 16l-4-4M29 16l-4 4"/>"""#,
-    "turtle": #"""<path d="M5 22c0-8 5-13 11-13s11 5 11 13z"/><path fill="none" d="M11 22l2-8M21 22l-2-8M16 9v13M8 22v5M22 22v5" stroke-width="2"/><circle cx="28" cy="18" r="3"/><circle cx="29" cy="17" r="0.9" fill="#231f20" stroke="none"/>"""#,
-    "snake": #"""<rect x="3" y="5" width="26" height="20" rx="9"/><circle cx="10" cy="13" r="5" fill="#fff"/><circle cx="22" cy="13" r="5" fill="#fff"/><circle cx="11" cy="14" r="2" fill="#231f20"/><circle cx="21" cy="14" r="2" fill="#231f20"/><path fill="none" stroke="#ef4444" d="M16 25v4M16 29l-2.5 2.5M16 29l2.5 2.5"/>"""#,
-    "rabbit": #"""<path d="M10 14C8 5 9 2 11 2s4 5 4 12zM17 14c0-9 1-12 3-12s3 3 2 12z"/><circle cx="16" cy="20" r="9"/><circle cx="12.5" cy="19" r="1.6" fill="#231f20" stroke="none"/><circle cx="19.5" cy="19" r="1.6" fill="#231f20" stroke="none"/><path fill="none" d="M14 23.5q2 1.5 4 0"/>"""#,
-    "lock": #"""<rect x="6" y="14" width="20" height="15" rx="3"/><path fill="none" d="M10 14V9a6 6 0 0112 0v5"/>"""#,
-    "vibrate": #"""<rect x="9" y="4" width="14" height="24" rx="3"/><path fill="none" d="M3 10v12M29 10v12M6 13v6M26 13v6"/>"""#,
-    "vibrateOff": #"""<rect x="9" y="4" width="14" height="24" rx="3"/><path fill="none" d="M3 10v12M29 10v12M6 13v6M26 13v6"/><path fill="none" stroke="#ef4444" stroke-width="3.5" d="M4 4l24 24"/>"""#,
+    "arrow": #"""
+<path d="M4 12h13V5l11 11-11 11v-7H4z"/>
+"""#,
+    "shield": #"""
+<path d="M16 3l11 4v8c0 7-5 11-11 14C10 26 5 22 5 15V7z"/>
+"""#,
+    "portal": #"""
+<circle cx="16" cy="16" r="12"/><path fill="none" d="M16 9a7 7 0 11-7 7M16 14a2 2 0 11-2 2"/>
+"""#,
+    "ghost": #"""
+<path d="M6 29V15a10 10 0 0120 0v14l-3.5-3-3 3-3.5-3-3.5 3-3-3z"/><circle cx="12" cy="15" r="2" fill="#231f20"/><circle cx="20" cy="15" r="2" fill="#231f20"/>
+"""#,
+    "flame": #"""
+<path d="M16 3c1 6 9 9 9 18a9 9 0 01-18 0c0-4 2-6 4-8 0 3 2 4 3 4-1-5 0-10 2-14z"/>
+"""#,
+    "tooth": #"""
+<path d="M7 5h18c1 8-1 12-3 22-2 0-3-6-6-6s-4 6-6 6C8 17 6 13 7 5z"/>
+"""#,
+    "burst": #"""
+<path d="M16 2l3.5 9 9.5-3.5L24 16l7 6-9.5-.5L20 31l-4-8-4 8-2.5-9.5L1 22l7-6-5-8.5L12.5 11z"/>
+"""#,
+    "axe": #"""
+<path d="M7 28L21 11" fill="none" stroke-width="4"/><path d="M17 4l11 9-7 3-6-6z"/>
+"""#,
+    "skull": #"""
+<path d="M16 4C9 4 5 9 5 15c0 4 2 6 4 7v5h14v-5c2-1 4-3 4-7 0-6-4-11-11-11z"/><circle cx="12" cy="15" r="3" fill="#231f20"/><circle cx="20" cy="15" r="3" fill="#231f20"/><path fill="none" d="M13 27v-4M19 27v-4"/>
+"""#,
+    "bomb": #"""
+<circle cx="14" cy="19" r="10"/><path fill="none" d="M21 11l4-4"/><path fill="#facc15" d="M26 2l1 3 3 1-3 1-1 3-1-3-3-1 3-1z"/>
+"""#,
+    "worm": #"""
+<circle cx="8" cy="22" r="5"/><circle cx="16" cy="16" r="5.5"/><circle cx="24" cy="9" r="6"/><circle cx="25.5" cy="8" r="1.4" fill="#231f20"/>
+"""#,
+    "apple": #"""
+<path d="M16 10C12 6 5 8 5 17c0 7 5 12 8 11 2-1 4-1 6 0 3 1 8-4 8-11 0-9-7-11-11-7z"/><path fill="none" d="M16 10c0-3 1-5 3-7"/><path fill="#4ade80" d="M19 5c3-3 7-2 8 0-3 3-6 2-8 0z"/>
+"""#,
+    "cherry": #"""
+<circle cx="10" cy="23" r="6"/><circle cx="22" cy="21" r="6"/><path fill="none" d="M10 17c2-7 6-11 12-12M22 15V5"/>
+"""#,
+    "magnet": #"""
+<path d="M5 4h8v13a3 3 0 006 0V4h8v13a11 11 0 01-22 0z"/><path fill="#fff" d="M5 4h8v5H5zM19 4h8v5h-8z"/>
+"""#,
+    "cloud": #"""
+<path d="M9 20a6 6 0 010-12 8 8 0 0115-1 6 6 0 010 13z"/><path fill="none" d="M10 25v3M16 25v4M22 25v3"/>
+"""#,
+    "chain": #"""
+<rect x="2" y="10" width="17" height="12" rx="6"/><rect x="13" y="10" width="17" height="12" rx="6"/>
+"""#,
+    "clock": #"""
+<circle cx="16" cy="17" r="12"/><path fill="none" d="M16 10v7l5 3M13 3h6"/>
+"""#,
+    "crown": #"""
+<path d="M4 25l2-15 7 7 3-11 3 11 7-7 2 15z"/>
+"""#,
+    "star": #"""
+<path d="M16 3l4 9 10 1-7.5 6.5 2.3 9.7L16 24l-8.8 5.2 2.3-9.7L2 13l10-1z"/>
+"""#,
+    "gift": #"""
+<rect x="4" y="12" width="24" height="16" rx="2"/><path fill="#ef4444" d="M4 12h24v5H4zM14 12h4v16h-4z"/><path fill="none" d="M16 12c-6-8-11-1-3 0M16 12c6-8 11-1 3 0"/>
+"""#,
+    "sprout": #"""
+<path d="M16 29V14" fill="none"/><path d="M16 17C16 9 8 7 4 9c0 8 6 10 12 8z"/><path d="M16 14c0-6 6-9 12-8 0 7-5 9-12 8z"/>
+"""#,
+    "bolt": #"""
+<path d="M19 2L6 18h8l-2 12 14-18h-8z"/>
+"""#,
+    "gear": #"""
+<path fill="none" stroke-width="5" d="M16 3v4M16 25v4M3 16h4M25 16h4M7 7l3 3M22 22l3 3M25 7l-3 3M10 22l-3 3"/><circle cx="16" cy="16" r="9"/><circle cx="16" cy="16" r="3.5" fill="#fff"/>
+"""#,
+    "grid": #"""
+<rect x="3" y="3" width="26" height="26" rx="3"/><path fill="none" d="M11.7 3v26M20.3 3v26M3 11.7h26M3 20.3h26"/>
+"""#,
+    "scissors": #"""
+<circle cx="8" cy="24" r="4"/><circle cx="24" cy="24" r="4"/><path fill="none" d="M10 21L26 4M22 21L6 4"/>
+"""#,
+    "clover": #"""
+<circle cx="11" cy="11" r="6.5"/><circle cx="21" cy="11" r="6.5"/><circle cx="11" cy="21" r="6.5"/><circle cx="21" cy="21" r="6.5"/><path fill="none" d="M16 16l-2 14"/>
+"""#,
+    "gem": #"""
+<path d="M9 5h14l6 8-13 16L3 13z"/><path fill="none" d="M3 13h26M12 13l4 16 4-16M9 5l3 8M23 5l-3 8"/>
+"""#,
+    "moon": #"""
+<path d="M22 4a13 13 0 100 24A10 10 0 0122 4z"/>
+"""#,
+    "bank": #"""
+<path d="M3 12L16 4l13 8z"/><path fill="none" stroke-width="3" d="M7 15v10M13 15v10M19 15v10M25 15v10M3 28h26"/>
+"""#,
+    "tag": #"""
+<path d="M3 16L16 3h12v12L15 28z"/><circle cx="22" cy="10" r="2.5" fill="#fff"/>
+"""#,
+    "tree": #"""
+<path d="M14 20h4v9h-4z"/><circle cx="16" cy="12" r="9"/>
+"""#,
+    "robot": #"""
+<rect x="5" y="9" width="22" height="16" rx="4"/><circle cx="12" cy="17" r="2.5" fill="#fff"/><circle cx="20" cy="17" r="2.5" fill="#fff"/><path fill="none" d="M16 9V4M12 25v3M20 25v3"/>
+"""#,
+    "bag": #"""
+<path d="M8 12a8 8 0 0116 0v16H8z"/><path fill="none" d="M12 21h8"/>
+"""#,
+    "basket": #"""
+<path d="M4 13h24l-3 15H7z"/><path fill="none" d="M9 13l5-9M23 13l-5-9M12 19v5M20 19v5"/>
+"""#,
+    "trophy": #"""
+<path d="M9 4h14v8a7 7 0 01-14 0z"/><path fill="none" d="M9 7H4c0 6 3 8 6 8M23 7h5c0 6-3 8-6 8M16 19v6M10 28h12"/>
+"""#,
+    "pause": #"""
+<rect x="7" y="5" width="6" height="22" rx="2"/><rect x="19" y="5" width="6" height="22" rx="2"/>
+"""#,
+    "play": #"""
+<path d="M8 4l20 12L8 28z"/>
+"""#,
+    "speaker": #"""
+<path d="M4 12h6l8-7v22l-8-7H4z"/><path fill="none" d="M22 11c3 3 3 7 0 10M25 7c6 5 6 13 0 18"/>
+"""#,
+    "speakerOff": #"""
+<path d="M4 12h6l8-7v22l-8-7H4z"/><path fill="none" d="M22 12l7 8M29 12l-7 8"/>
+"""#,
+    "trash": #"""
+<path d="M6 9h20l-2 20H8z"/><path fill="none" d="M4 9h24M12 9V4h8v5M13 14v10M19 14v10"/>
+"""#,
+    "target": #"""
+<circle cx="16" cy="16" r="12"/><circle cx="16" cy="16" r="7" fill="#fff"/><circle cx="16" cy="16" r="2.5" fill="#ef4444"/>
+"""#,
+    "move": #"""
+<path fill="none" d="M16 3v26M3 16h26M16 3l-4 4M16 3l4 4M16 29l-4-4M16 29l4-4M3 16l4-4M3 16l4 4M29 16l-4-4M29 16l-4 4"/>
+"""#,
+    "turtle": #"""
+<path d="M5 22c0-8 5-13 11-13s11 5 11 13z"/><path fill="none" d="M11 22l2-8M21 22l-2-8M16 9v13M8 22v5M22 22v5" stroke-width="2"/><circle cx="28" cy="18" r="3"/><circle cx="29" cy="17" r="0.9" fill="#231f20" stroke="none"/>
+"""#,
+    "snake": #"""
+<rect x="3" y="5" width="26" height="20" rx="9"/><circle cx="10" cy="13" r="5" fill="#fff"/><circle cx="22" cy="13" r="5" fill="#fff"/><circle cx="11" cy="14" r="2" fill="#231f20"/><circle cx="21" cy="14" r="2" fill="#231f20"/><path fill="none" stroke="#ef4444" d="M16 25v4M16 29l-2.5 2.5M16 29l2.5 2.5"/>
+"""#,
+    "rabbit": #"""
+<path d="M10 14C8 5 9 2 11 2s4 5 4 12zM17 14c0-9 1-12 3-12s3 3 2 12z"/><circle cx="16" cy="20" r="9"/><circle cx="12.5" cy="19" r="1.6" fill="#231f20" stroke="none"/><circle cx="19.5" cy="19" r="1.6" fill="#231f20" stroke="none"/><path fill="none" d="M14 23.5q2 1.5 4 0"/>
+"""#,
+    "lock": #"""
+<rect x="6" y="14" width="20" height="15" rx="3"/><path fill="none" d="M10 14V9a6 6 0 0112 0v5"/>
+"""#,
+    "vibrate": #"""
+<rect x="9" y="4" width="14" height="24" rx="3"/><path fill="none" d="M3 10v12M29 10v12M6 13v6M26 13v6"/>
+"""#,
+    "vibrateOff": #"""
+<rect x="9" y="4" width="14" height="24" rx="3"/><path fill="none" d="M3 10v12M29 10v12M6 13v6M26 13v6"/><path fill="none" stroke="#ef4444" stroke-width="3.5" d="M4 4l24 24"/>
+"""#,
 ]
 
 let skillIcons: [String: IconDef] = [
