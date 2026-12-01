@@ -1,0 +1,25 @@
+name: Kivrik
+options:
+  bundleIdPrefix: com.kivrik
+  deploymentTarget:
+    iOS: "14.0"
+settings:
+  base:
+    SWIFT_VERSION: "5.9"
+    MARKETING_VERSION: "1.2"
+    CURRENT_PROJECT_VERSION: "3"
+targets:
+  Kivrik:
+    type: application
+    platform: iOS
+    sources: [Kivrik]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.kivrik.game
+        TARGETED_DEVICE_FAMILY: "1"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: "Kıvrık Yılan"
+        INFOPLIST_KEY_UIRequiresFullScreen: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon

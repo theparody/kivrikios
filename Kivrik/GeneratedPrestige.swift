@@ -1,0 +1,33 @@
+// AUTO-GENERATED from Prestige.kt
+import Foundation
+
+let allPUps: [PUp] = [
+    PUp(id: "legacy1", name: "Yön Mirası", icon: "🧭", costs: [4], parent: nil, parentMax: false, desc: "Her yeniden ekişte ↓ ↑ ← yönleri ve Duvar Yastığı açık başlar."),
+    PUp(id: "soil", name: "Bereketli Toprak", icon: "🌾", costs: [2, 4, 8, 14, 26], parent: nil, parentMax: false, desc: "Tüm elma kazançların seviye başına %15 artar."),
+    PUp(id: "bargain", name: "Pazarlıkçı", icon: "🏷️", costs: [2, 4, 8, 14, 26], parent: nil, parentMax: false, desc: "Yetenek fiyatları seviye başına %3 ucuzlar (toplam indirim en çok %45)."),
+    PUp(id: "seedLuck", name: "Tohum Bereketi", icon: "🌱", costs: [4, 10, 22], parent: nil, parentMax: false, desc: "Her yeniden ekişte kazandığın Altın Tohum seviye başına %10 artar."),
+    PUp(id: "gift", name: "Hediye Sepeti", icon: "🧺", costs: [3, 8, 16], parent: nil, parentMax: false, desc: "Yeniden ekince 150 / 500 / 1200 elmayla başlarsın."),
+    PUp(id: "goldAge", name: "Altın Çağ", icon: "👑", costs: [6, 14, 30], parent: nil, parentMax: false, desc: "Altın elmalar seviye başına +0.5 kat daha değerli."),
+    PUp(id: "bag", name: "Dolu Çanta", icon: "🎒", costs: [8, 24], parent: nil, parentMax: false, desc: "Tur başına tüm hakların (yastık, portal, hayalet, çekiç...) üst sınırı seviye başına +1 artar."),
+    PUp(id: "fang", name: "Güçlü Diş", icon: "🦷", costs: [6, 16, 36], parent: nil, parentMax: false, desc: "Her ısırığın hasarı seviye başına +1 artar."),
+    PUp(id: "goldP", name: "Altın Şans", icon: "🍀", costs: [8, 20, 44], parent: nil, parentMax: false, desc: "Altın elma çıkma şansı seviye başına +%1 artar."),
+    PUp(id: "stormP", name: "Fırtına Ruhu", icon: "⛈️", costs: [10, 26], parent: nil, parentMax: false, desc: "Yıldırım seviye başına %8 daha sık düşer (Yıldırım yeteneği gerekir)."),
+    PUp(id: "orchardP", name: "Bereketli Fidan", icon: "🌳", costs: [12, 30], parent: nil, parentMax: false, desc: "Fidan seviye başına %10 daha sık elma verir (Fidan yeteneği gerekir)."),
+    PUp(id: "magnetP", name: "Mıknatıs Ruhu", icon: "🧲", costs: [14, 34], parent: nil, parentMax: false, desc: "Mıknatıs çekim alanı seviye başına yarım kare genişler (Mıknatıs yeteneği gerekir)."),
+    PUp(id: "regenP", name: "Çabuk Yenilenme", icon: "♻️", costs: [16, 36], parent: nil, parentMax: false, desc: "Yastık, Portal, Çekiç, Paten ve Isı Kalkanı seviye başına 6 elma daha çabuk yenilenir."),
+    PUp(id: "phoenixP", name: "Anka Tüyü", icon: "🔥", costs: [30, 70], parent: nil, parentMax: false, desc: "Her tur seviye başına +1 Anka Kuşu hakkıyla başlarsın."),
+    PUp(id: "rainP", name: "Gökyüzü Bereketi", icon: "🌧️", costs: [14, 32], parent: nil, parentMax: false, desc: "Elma Yağmuru her yağışta seviye başına +1 elma daha düşürür (Elma Yağmuru yeteneği gerekir)."),
+    PUp(id: "splitP", name: "Çoğalma Ruhu", icon: "🧬", costs: [16, 38], parent: nil, parentMax: false, desc: "Çoğalan Elma şansı seviye başına +%1 artar (Çoğalan Elma yeteneği gerekir)."),
+    PUp(id: "tasteP", name: "Tatlı Şans", icon: "🍬", costs: [12, 28], parent: nil, parentMax: false, desc: "Çifte Lezzet şansı seviye başına +%1 artar (Çifte Lezzet yeteneği gerekir)."),
+    PUp(id: "critP", name: "Keskin Göz", icon: "🎯", costs: [10, 24, 48], parent: nil, parentMax: false, desc: "Kritik Isırık şansı seviye başına +%2 artar (Kritik Isırık yeteneği gerekir)."),
+    PUp(id: "blastP", name: "Dinamit Ustası", icon: "🧨", costs: [18, 40], parent: nil, parentMax: false, desc: "Patlayıcı Elma hasarı seviye başına +1 artar (Patlayıcı Elma yeteneği gerekir)."),
+    PUp(id: "voltP", name: "Yüksek Voltaj", icon: "🔋", costs: [20, 44], parent: nil, parentMax: false, desc: "Güçlü Mıknatıs hasarı seviye başına +1 artar (Güçlü Mıknatıs yeteneği gerekir)."),
+    PUp(id: "soil2", name: "Altın Toprak", icon: "🌻", costs: [25, 45, 75], parent: "soil", parentMax: true, desc: "Elma kazancın seviye başına ek +%10 artar."),
+    PUp(id: "seedLuck2", name: "Tohum Bereketi II", icon: "🌳", costs: [35, 65, 100], parent: "seedLuck", parentMax: true, desc: "Yeniden ekişte kazandığın Altın Tohum seviye başına ek %12 artar."),
+    PUp(id: "gift2", name: "Büyük Sepet", icon: "🎁", costs: [30, 60, 120], parent: "gift", parentMax: true, desc: "Yeniden ekince 5K / 20K / 80K elmayla başlarsın (Hediye Sepeti yerine geçer)."),
+    PUp(id: "legacy2", name: "Kaçış Mirası", icon: "🌀", costs: [12], parent: "legacy1", parentMax: false, desc: "Her yeniden ekişte Duvardan Geçiş ve Hayalet Kuyruk açık başlar."),
+    PUp(id: "stoneHeritage", name: "Taş Mirası", icon: "⛏️", costs: [30], parent: "legacy2", parentMax: false, desc: "Her yeniden ekişte Taş Çekici açık başlar."),
+    PUp(id: "iceHeritage", name: "Buz Mirası", icon: "⛸️", costs: [50], parent: "stoneHeritage", parentMax: false, desc: "Her yeniden ekişte Buz Pateni açık başlar."),
+    PUp(id: "lavaHeritage", name: "Lav Mirası", icon: "🌋", costs: [60], parent: "iceHeritage", parentMax: false, desc: "Her yeniden ekişte Isı Kalkanı açık başlar."),
+    PUp(id: "caveHeritage", name: "Mağara Mirası", icon: "🏮", costs: [80], parent: "lavaHeritage", parentMax: false, desc: "Her yeniden ekişte Fener açık başlar."),
+]
